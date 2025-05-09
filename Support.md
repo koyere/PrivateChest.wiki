@@ -53,8 +53,8 @@ Feel free to ask your questions in the language you're most comfortable with.
 Thank you for using PrivateChest Free!  
 If you enjoy the plugin, consider leaving a ⭐ on GitHub and a positive rating on:
 
-- [SpigotMC](https://www.spigotmc.org/resources/privatechest.XXXXXX/)
-- [Modrinth](https://modrinth.com/plugin/privatechest)
-- [Polymart](https://polymart.org/resource/privatechest.XXXXXX/)
+- [SpigotMC](https://www.spigotmc.org/resources/privatechest.124359/)
+- [Modrinth](https://modrinth.com/plugin/privatechestfree)
+- [Polymart](https://polymart.org/product/7633/privatechest)
 
 Your support keeps the project alive 💛
